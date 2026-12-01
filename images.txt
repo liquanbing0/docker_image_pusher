@@ -10,3 +10,4 @@ jumpserver/web:v4.10.20-ce
 jumpserver/koko:v4.10.20-ce
 jumpserver/lion:v4.10.20-ce
 jumpserver/chen:v4.10.20-ce
+ghcr.io/yetone/magpie:latest
